@@ -1,0 +1,21 @@
+{
+ "corpus": "id/bengkulu/acts",
+ "path": "indonesia/bengkulu/acts",
+ "acts": 12,
+ "future_branch": "future",
+ "publisher": "JDIH Provinsi Bengkulu (Biro Hukum Sekretariat Daerah Provinsi Bengkulu)",
+ "name": "Bengkulu (Indonesia)",
+ "code": "ID-BE",
+ "language": "id",
+ "coverage": "12 acts, 12 dated versions from 2014-08-14 to 2025-10-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2014-08-14",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: JDIH Provinsi Bengkulu (Biro Hukum Sekretariat Daerah Provinsi Bengkulu).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
